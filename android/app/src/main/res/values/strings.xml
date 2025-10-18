@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">bus_booking</string>
+    <string name="app_name">Bus Booking</string>
+    <string name="server_client_id">783624674572-1f563a7km2cp0b3j7i31ogj4g4athuil.apps.googleusercontent.com</string>
 </resources>

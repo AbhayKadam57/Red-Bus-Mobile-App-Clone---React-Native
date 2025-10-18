@@ -35,6 +35,18 @@ local.properties
 !debug.keystore
 .kotlin/
 
+# SECURITY: Sensitive files - DO NOT COMMIT
+keystore.jks
+google-services.json
+GoogleService-Info.plist
+.env
+.env.local
+.env.development
+.env.production
+gradle.properties
+release.keystore
+upload-keystore.jks
+
 # node.js
 #
 node_modules/
